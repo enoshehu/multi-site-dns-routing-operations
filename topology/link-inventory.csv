@@ -1,0 +1,10 @@
+type,source,destination,source_state,destination_state
+Copper Straight-Through,Client:FastEthernet0,Switch0:FastEthernet0/1,Green,Green
+Copper Straight-Through,Switch0:FastEthernet0/2,Local DNS Server:FastEthernet0,Green,Green
+Copper Straight-Through,Switch0:FastEthernet0/4,Company:FastEthernet0/0,Green,Green
+Serial (DCE on Company),Company:Serial0/0/0,Internet:Serial0/0/0,Green,Green
+Serial (DCE on Internet),Internet:Serial0/0/1,Example:Serial0/0/0,Green,Green
+Copper Cross-Over,Internet:FastEthernet0/0,Root DNS Server:FastEthernet0,Green,Green
+Copper Straight-Through,Example:FastEthernet0/0,Switch1:FastEthernet0/1,Green,Green
+Copper Straight-Through,Switch1:FastEthernet0/4,server.example.com:FastEthernet0,Green,Green
+Copper Straight-Through,Switch1:FastEthernet0/5,authority.example.com:FastEthernet0,Green,Green

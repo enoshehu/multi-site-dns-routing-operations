@@ -1,0 +1,11 @@
+name,model,power,role,site_or_layer
+Client,PC-PT,On,User workstation,Company LAN
+Local DNS Server,Server-PT,On,Recursive DNS resolver,Company LAN
+Switch0,2950-24,On,Access switch,Company LAN
+Company,1841,On,Company edge router,Company edge
+Internet,1841,On,Transit router,WAN core
+Root DNS Server,Server-PT,On,DNS root service,WAN services
+Example,1841,On,Remote-site router,Remote edge
+Switch1,2950-24,On,Access switch,Remote LAN
+server.example.com,Server-PT,On,Application and delegated DNS target,Remote LAN
+authority.example.com,Server-PT,On,Authoritative DNS service,Remote LAN
