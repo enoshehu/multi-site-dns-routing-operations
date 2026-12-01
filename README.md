@@ -3,7 +3,9 @@
 **Cisco Packet Tracer 9**
 **10 devices · 9 links · 2 access networks · 3 routed hops**
 
-This is an adapted and audited Cisco reference topology focused on one practical question: how a client reaches a remote web service when DNS and routed sites are involved.
+This lab answers one practical question: how does a client reach a web service at a remote site when the name has to be resolved through a local resolver, a root server and an authoritative server?
+
+It starts from Cisco's `Multilevel_DNS` sample topology. My work is the audit and documentation around it: a full device and link inventory, verification of the resolution path and the HTTP result, and a troubleshooting procedure for name-resolution failures.
 
 ## Adaptation shown in the project
 

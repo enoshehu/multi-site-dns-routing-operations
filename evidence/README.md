@@ -11,7 +11,6 @@ The evidence is grouped by what it proves: the topology summary explains the sit
 
 | File                                      | Purpose                                                     | Status    |
 | ----------------------------------------- | ----------------------------------------------------------- | --------- |
-| `multi-site-dns-routing-operations.pkt` | Original local Packet Tracer project                        | Preserved |
 | `topology-workspace-zoom.png`           | Clean adapted Packet Tracer canvas crop; no dates or clocks | Present   |
 | `topology-audit-summary.png`            | High-resolution visual showing sites and DNS flow           | Present   |
 | `complete-inventory-summary.png`        | Complete 10-device/9-link evidence view                     | Present   |
