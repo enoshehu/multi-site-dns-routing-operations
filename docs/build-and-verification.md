@@ -6,7 +6,7 @@ This page explains how I approached the lab and what the final evidence proves.
 
 I reviewed several Cisco examples before choosing `Multilevel_DNS`. It already had the pieces needed for a focused multi-site service story: two access networks, three routed hops, a client, a local resolver, a root DNS server, an authoritative DNS server and a remote application server.
 
-I saved a separate project copy at [`../evidence/multi-site-dns-routing-operations.pkt`](../evidence/multi-site-dns-routing-operations.pkt).
+I saved a separate project copy at [`../multi-site-dns-routing-operations.pkt`](../multi-site-dns-routing-operations.pkt).
 
 ## Reading the topology
 
